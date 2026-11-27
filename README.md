@@ -45,4 +45,4 @@ A scraper that collects book data and writes it straight into Google Sheets, so 
 
 ## 📫 Say hi
 
-I'm open to freelance backend and automation work. Reach me at [LinkedIn]([https://www.linkedin.com/in/yousef-anwar-699bb9218/])
+I'm open to freelance backend and automation work.
