@@ -26,7 +26,7 @@ A scraper that collects book data and writes it straight into Google Sheets, so 
 
 **[site2md](https://github.com/Yo9sefbest/site2md)**
 A command-line crawler that turns a website or docs section into clean Markdown and RAG-ready chunks for LLMs. It respects robots.txt, rate-limits itself, stays inside the section you point it at, and keeps code blocks and tables intact. Also usable as a Python library.
-`Python`.
+`Python`
 
 ## 🛠️ Tools I work with
 
