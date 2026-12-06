@@ -1,8 +1,6 @@
 # Hey, I'm Yousef 👋
 
-I'm a backend developer and a Computer Science & Physics student, and I've always been curious about how things work under the hood. I build programs for fun, and most of them start the same way: I notice something repetitive and think, "I could automate that."
-
-I like the parts of software most people never see: the API behind an app, the script that quietly saves an hour a day, the dashboard that makes a messy process easy to manage. Backend is where I'm strongest, but I'm also happy to build the frontend or write some Python when a project calls for it.
+I'm a backend developer and a Computer Science & Physics student, and a Full-Stack MERN & AI Developer
 
 ## 🔧 What I build
 
