@@ -1,6 +1,6 @@
 # Hey, I'm Yousef 👋
 
-I'm a backend developer and a Computer Science & Physics student, and a Full-Stack MERN & AI Developer
+I'm a Computer Science & Physics student, and a Full-Stack MERN & AI Developer
 
 ## 🔧 What I build
 
